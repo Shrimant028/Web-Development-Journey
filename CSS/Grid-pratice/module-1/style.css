@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.d-inline {
+  display: inline;
+}
+body {
+  margin-top: 10px;
+  font-family: "Inter", sans-serif;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.leftnav {
+  margin-right: auto;
+  margin-left: 1em;
+}
+.leftnav h2 {
+  margin-right: auto;
+  font-weight: 900;
+}
+.leftnav p {
+  font-weight: 600;
+}
+.lastbutton {
+  margin-right: 1em;
+}
+.button-style {
+  padding-inline: 10px;
+  padding-block: 5px;
+  border-radius: 15px;
+  border: none;
+  font-weight: 500;
+}
+.button-style:hover {
+  background-color: black;
+  color: white;
+}
+
+/* styling to grid-container */
+
+.grid-container {
+  padding: 10px;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(3, auto);
+  gap: 1em;
+  height: 100%;
+  grid-template-areas:
+    "cont1 cont1  cont2 cont3"
+    "cont4 cont5  cont5 cont6"
+    "cont7 cont7 cont8 cont6";
+}
+.grid-box {
+  border-radius: 13px;
+}
+.container1 {
+  grid-area: cont1;
+  padding-left: 25px;
+  padding-block: 20px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10, 20, 40, 0.9) 0%,
+      rgba(10, 20, 40, 0.6) 40%,
+      rgba(10, 20, 40, 0) 75%
+    ),
+    url("mountains.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 5px;
+  color: white;
+}
+.button-welcome {
+  background-color: #314261e0;
+  border: none;
+  color: white;
+  padding-inline: 10px;
+  padding-block: 7px;
+  border-radius: 999px;
+}
+.web-name {
+  color: #b697fd;
+}
+.button-explore {
+  background: linear-gradient(90deg, #7f66f4, #b697fd, #7a5ef0);
+  border: none;
+  padding-block: 8px;
+  padding-inline: 8px;
+  border-radius: 999px;
+}
+.button-explore::after {
+  content: " \2192"; /* the → arrow */
+}
+
+.container2 {
+  grid-area: cont2;
+  background: linear-gradient(180deg, #745ae9 0%, #5a45c4 40%, #372c80 80%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding-inline: 15px;
+}
+.container2 img {
+  height: 30%;
+  width: 30%;
+}
+.container2 h1 {
+  font-weight: bold;
+}
+
+.container3 {
+  grid-area: cont3;
+  background-image: url(flower-pod-img.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.container4 {
+  grid-area: cont4;
+  padding-inline: 15px;
+  font-size: large;
+  background-color: whitesmoke;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.container4 h5 {
+  font-weight: bold;
+  padding-top: 5px;
+}
+.imges {
+  padding-block: 5px;
+}
+.container4 img {
+  height: 30px;
+  width: 30px;
+}
+
+.container5 {
+  grid-area: cont5;
+  background-color: #215751;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding-inline: 25px;
+}
+.container5 img {
+  height: 40px;
+  width: 40px;
+}
+.container6 {
+  grid-area: cont6;
+  background-color: #fbe4cf;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding-inline: 15px;
+  align-items: center;
+  padding-block: 20px;
+}
+.learn-more {
+  border: 1px solid black;
+  border-radius: 999px;
+  padding-block: 5px;
+  padding-inline: 10px;
+  font-weight: 700;
+}
+.learn-more::after {
+  content: " \2192"; /* the → arrow */
+}
+
+.container6 p {
+  font-size: small;
+}
+.container7 {
+  grid-area: cont7;
+  background-color: #3e328f;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-block: 20px;
+}
+.trophy-img {
+  height: 60px;
+  width: 60px;
+}
+.container7 p {
+  font-size: 11px;
+  line-height: 2;
+}
+.move-btn {
+  background-color: #e3d3d33f;
+  border-radius: 50%;
+  padding: 5px;
+}
+.container8 {
+  grid-area: cont8;
+  background-image: url(laptop-org.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
