@@ -1,40 +1,50 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
+
 .d-inline {
   display: inline;
 }
+
 body {
   margin-top: 10px;
   font-family: "Inter", sans-serif;
 }
+
 .navbar {
   display: flex;
   align-items: center;
   gap: 15px;
 }
+
 .leftnav {
   margin-right: auto;
   margin-left: 1em;
 }
+
 .leftnav h2 {
   margin-right: auto;
   font-weight: 900;
 }
+
 .leftnav p {
   font-weight: 600;
 }
+
 .lastbutton {
-  margin-right: 1em;
+  margin-right: 1rem;
 }
+
 .button-style {
-  padding-inline: 10px;
-  padding-block: 5px;
-  border-radius: 15px;
+  padding-inline: 1rem;
+  padding-block: 0.5rem;
+  border-radius: 1rem;
   border: none;
   font-weight: 500;
 }
+
 .button-style:hover {
   background-color: black;
   color: white;
@@ -43,32 +53,30 @@ body {
 /* styling to grid-container */
 
 .grid-container {
-  padding: 10px;
+  padding: 0.8rem;
   background-color: white;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-template-rows: repeat(3, auto);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1em;
-  height: 100%;
   grid-template-areas:
     "cont1 cont1  cont2 cont3"
     "cont4 cont5  cont5 cont6"
     "cont7 cont7 cont8 cont6";
 }
+
 .grid-box {
   border-radius: 13px;
 }
+
 .container1 {
   grid-area: cont1;
-  padding-left: 25px;
-  padding-block: 20px;
+  padding-left: 1.2em;
+  padding-block: 1.2rem;
   background:
-    linear-gradient(
-      90deg,
+    linear-gradient(90deg,
       rgba(10, 20, 40, 0.9) 0%,
       rgba(10, 20, 40, 0.6) 40%,
-      rgba(10, 20, 40, 0) 75%
-    ),
+      rgba(10, 20, 40, 0) 75%),
     url("mountains.jpg");
   background-size: cover;
   background-position: center;
@@ -76,29 +84,34 @@ body {
   flex-direction: column;
   align-items: start;
   justify-content: center;
-  gap: 5px;
+  gap: 0.4em;
   color: white;
 }
+
 .button-welcome {
   background-color: #314261e0;
   border: none;
   color: white;
-  padding-inline: 10px;
-  padding-block: 7px;
+  padding-inline: 0.8rem;
+  padding-block: 0.4rem;
   border-radius: 999px;
 }
+
 .web-name {
   color: #b697fd;
 }
+
 .button-explore {
   background: linear-gradient(90deg, #7f66f4, #b697fd, #7a5ef0);
   border: none;
-  padding-block: 8px;
-  padding-inline: 8px;
+  padding-block: 0.6rem;
+  padding-inline: 0.6rem;
   border-radius: 999px;
 }
+
 .button-explore::after {
-  content: " \2192"; /* the → arrow */
+  content: " \2192";
+  /* the → arrow */
 }
 
 .container2 {
@@ -108,43 +121,50 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 10px;
-  padding-inline: 15px;
+  align-items: center;
+  gap: 0.7rem;
+  padding-block: 1.3rem;
 }
+
 .container2 img {
-  height: 30%;
-  width: 30%;
+  height: 3rem;
+  width: 2.8rem;
 }
+
 .container2 h1 {
   font-weight: bold;
 }
 
 .container3 {
   grid-area: cont3;
-  background-image: url(flower-pod-img.jpg);
+  background-image: url(flower-pod.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  min-height: 260px;
+
 }
 
 .container4 {
   grid-area: cont4;
-  padding-inline: 15px;
   font-size: large;
   background-color: whitesmoke;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 15px;
+  gap: 1rem;
 }
+
 .container4 h5 {
   font-weight: bold;
-  padding-top: 5px;
+  padding-top: 0.5rem;
 }
+
 .imges {
-  padding-block: 5px;
+  padding-block: 0.5rem;
 }
+
 .container4 img {
   height: 30px;
   width: 30px;
@@ -156,38 +176,45 @@ body {
   color: white;
   display: flex;
   align-items: center;
-  gap: 30px;
-  padding-inline: 25px;
+  justify-content: center;
+  gap: 2rem;
+  /* padding-inline: 25px; */
 }
+
 .container5 img {
-  height: 40px;
-  width: 40px;
+  height: 2.2rem;
+  width: 2.2rem;
 }
+
 .container6 {
   grid-area: cont6;
   background-color: #fbe4cf;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 10px;
-  padding-inline: 15px;
+  gap: 0.9rem;
+  padding-inline: 1rem;
   align-items: center;
-  padding-block: 20px;
+  padding-block: 1rem;
 }
+
 .learn-more {
   border: 1px solid black;
   border-radius: 999px;
-  padding-block: 5px;
-  padding-inline: 10px;
+  padding-block: 0.5rem;
+  padding-inline: 0.7rem;
   font-weight: 700;
 }
+
 .learn-more::after {
-  content: " \2192"; /* the → arrow */
+  content: " \2192";
+  /* the → arrow */
 }
 
 .container6 p {
   font-size: small;
 }
+
 .container7 {
   grid-area: cont7;
   background-color: #3e328f;
@@ -195,26 +222,111 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
-  padding-block: 20px;
+  gap: 1rem;
+  padding: 1rem;
 }
+
 .trophy-img {
-  height: 60px;
-  width: 60px;
+  height: 3.8rem;
+  width: 3.8rem;
 }
+
 .container7 p {
-  font-size: 11px;
+  font-size: 0.8rem;
   line-height: 2;
 }
+
 .move-btn {
   background-color: #e3d3d33f;
   border-radius: 50%;
-  padding: 5px;
+  padding: 0.5rem;
 }
+
 .container8 {
+  min-height: 120px;
   grid-area: cont8;
-  background-image: url(laptop-org.jpg);
+  background-image: url(laptop.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+/* media queries for tablet devices */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+    grid-template-areas:
+      "cont1 cont2"
+      "cont3 cont4"
+      "cont5 cont7"
+      "cont6 cont8";
+  }
+}
+
+/* media queries for mobile devices */
+
+@media(max-width: 540px) {
+  .grid-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .container3 {
+    height: 15vh;
+    width: 100%;
+  }
+
+  .container8 {
+    width: 100%;
+  }
+
+  .container5 {
+    padding-block: 1rem;
+  }
+  h1 {
+    font-size: 1.3rem
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  p {
+    font-size: 0.8rem;
+  }
+
+  .button-style {
+    font-size: 0.8rem;
+    padding-inline: 0.5rem;
+    padding-block: 0.25rem;
+  }
+
+}
+
+@media (max-width: 395px) {
+  .navbar button{
+    font-size: 0.6rem;
+    padding-inline: 0.25rem;
+    padding-block: 0.25rem;
+  }
+  h1 {
+    font-size: 0.9rem
+  }
+
+  h2 {
+    font-size: 0.8rem;
+  }
+
+  h3 {
+    font-size: 0.6rem;
+  }
+
+  p {
+    font-size: 0.5rem;
+  }
 }
