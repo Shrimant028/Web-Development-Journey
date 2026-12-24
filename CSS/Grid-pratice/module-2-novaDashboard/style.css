@@ -35,7 +35,6 @@ body {
 .sidebar {
     height: 100vh;
     position: sticky;
-    left: 0;
     top: 0;
     background-color: var(--sidebarBg);
     color: white;
@@ -166,14 +165,7 @@ header {
     background-color: #F3F4F9;
     margin-left: 1rem;
     width: 90%;
-
 }
-
-input[type="search"]:focus {
-    outline: none;
-    border-color: var(--primary, #645AF8);
-}
-
 .left-header {
     display: flex;
     align-items: center;
@@ -187,12 +179,9 @@ input[type="search"]:focus {
     margin-right: 1rem;
     border: 1px solid black;
 }
-
-
 main {
     flex: 1;
     background-color: var(--pageBackground);
-    height: 80vh;
     padding-inline: 1rem;
     padding-top: 1.01rem;
 }
@@ -271,7 +260,7 @@ main {
     content: " ▾";
 }
 .graph-img {
-    height: 85%;
+    height: 100%;
     width: 100%;
 }
 .cont6 {
