@@ -281,7 +281,8 @@ main {
 }
 
 .graph-img {
-    height: 100%;
+    height: auto;
+    margin-block: auto;
     width: 100%;
 }
 
