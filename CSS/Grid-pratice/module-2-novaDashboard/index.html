@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova-Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="dis-flex logo-name">
+        <img class="logo-img" src="novadash-icon.png" alt="logo-img" />
+        <h2>NovaDash</h2>
+      </div>
+      <a href="/dashboard" class="side-menu">
+        <img src="house.png" alt="" class="icon" />
+        <span class="sidebar-title">Dashboard</span>
+      </a>
+      <a href="/analytics" class="side-menu">
+        <img src="analytics-img.png" alt="" class="icon" />
+        <span class="sidebar-title">Analytics</span>
+      </a>
+      <a href="/Projects" class="side-menu">
+        <img src="folder-closed.png" alt="" class="icon" />
+        <span class="sidebarTitle">Projects</span>
+      </a>
+      <a href="/teams" class="side-menu">
+        <img src="teams-img.png" alt="" class="icon" />
+        <span class="sidebarTitle">Teams</span>
+      </a>
+      <a href="/Messages" class="side-menu">
+        <img src="mail.png" alt="" class="icon" />
+        <span class="sidebarTitle">Messages</span>
+        <span class="notification-badge sideTitle">3</span>
+      </a>
+      <a href="/settings" class="side-menu">
+        <img src="settings.png  " alt="" class="icon" />
+        <span class="sidebarTitle">settings</span>
+      </a>
+      <div class="upgrade-box">
+        <img src="novadash-rocket.png" alt="" />
+        <h4>Upgrade to pro</h4>
+        <p>Get more features and unlock your potential</p>
+        <button type="button">Upgrade</button>
+      </div>
+    </div>
+    <div class="page">
+      <header>
+        <div class="search">
+          <img src="search.png" alt="" />
+          <label for="search"></label>
+          <input
+          id="search"
+            type="search"
+            placeholder="Search Anything...."
+            name="search"
+            class="search-input"
+          />
+        </div>
+        <div class="left-header">
+          <img src="bell-ring.png" alt="" />
+          <img class="dp-img" src="dp-img.jpg" alt="" />
+        </div>
+      </header>
+      <main>
+        <h1>Dashboard</h1>
+        <p>Welcome back, Alex! Here's is what's happening today.</p>
+        <div class="grid-cont">
+          <div class="cont cont1">
+            <img class="grid-icons" src="user-group.png" alt="users" />
+            <div class="mid-text">
+              <p class="stat-value">12.5K</p>
+              <span class="growth">12%</span>
+            </div>
+            <p>Total users</p>
+          </div>
+          <div class="cont cont2">
+            <img class="grid-icons" src="shopping-cart.png" alt="shoping-img" />
+            <div class="mid-text">
+              <p class="stat-value">24.8K</p>
+              <span class="growth">8%</span>
+            </div>
+            <p>Total Revenue</p>
+          </div>
+          <div class="cont cont3">
+            <img class="grid-icons" src="document.png" alt="shoping-img" />
+            <div class="mid-text">
+              <p class="stat-value">892</p>
+              <span class="growth">5%</span>
+            </div>
+            <p>New Orders</p>
+          </div>
+          <div class="cont cont4">
+            <img class="grid-icons" src="star.png" alt="shoping-img" />
+            <div class="mid-text">
+              <p class="stat-value">4.8</p>
+              <span class="growth">0.2%</span>
+            </div>
+            <p>Customer Rating</p>
+          </div>
+          <div class="cont cont5">
+            <div class="cont5-top">
+              <h3>Revenue Overview</h3>
+              <p class="down-arrow">Last 6 Months</p>
+            </div>
+            <img class="graph-img" src="revenue-nre-img.png" alt="" />
+          </div>
+          <div class="cont cont6">
+            <div class="cont6-top">
+              <h3>Top Proudcts</h3>
+              <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="top-products">
+              <div class="product">
+                <img class="product-img" src="headphones.jpg" alt="headphones">
+                <div class="name-price">
+                  <p>Wireless Headphones</p>
+                  <span>$4,200</span>
+                </div>
+                <span>14%</span>
+              </div>
+              <div class="product">
+                <img class="product-img" src="smart-watch.jpg" alt="smart-watch">
+                <div class="name-price">
+                  <p>Smart Watch</p>
+                  <span>$3,800</span>
+                </div>
+                <span>12%</span>
+              </div>
+              <div class="product">
+                <img class="product-img" src="shoes.jpg" alt="shoes">
+                <div class="name-price">
+                  <p>Running Shoes</p>
+                  <span>$2,900</span>
+                </div>
+                <span>8%</span>
+              </div>
+            </div>
+          </div>
+          <div class="cont cont7">
+            <div class="cont7-top">
+              <p>Recent Activity</p>
+              <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="cont7-bottom">
+              <div class="activity">
+                <img class="recent-icons" src="user-round-plus.png" alt="">
+                <p>New user signed up: sarah@example.com</p>
+                <p class="act-time-ago">2m ago</p>
+              </div>
+              <div class="activity">
+                <img class="recent-icons" src="shopping-cart.png" alt="">
+                <p>New order placed: #ORD-7845</p>
+                <p class="act-time-ago">30m ago</p>
+              </div>
+              <div class="activity">
+                <img class="recent-icons" src="mail.png" alt="">
+                <p>New message from John Doe</p>
+                <p class="act-time-ago">59m ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer></footer>
+    </div>
+  </body>
+</html>
