@@ -38,6 +38,7 @@ body {
     top: 0;
     background-color: var(--sidebarBg);
     color: white;
+    overflow-y: auto;  /* to fix the overflow for short screen height */
 }
 
 .logo-name {
