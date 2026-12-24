@@ -11,12 +11,12 @@
     --revenueBg: #F1FAF2;
     --orderBg: #F1F0FE;
     --ratingBg: #FEF2E8;
-    --sidebarTitle: #A9B7D1;
+    --sidebar-title: #A9B7D1;
 }
 
 /* utility classes */
 .sidebar-title {
-    color: var(--sidebarTitle);
+    color: var(--sidebar-title);
 }
 
 /* ends utility */
@@ -69,7 +69,7 @@ body {
 
 a {
     text-decoration: none;
-    color: var(--sidebarTitle);
+    color: var(--sidebar-title);
 }
 
 
@@ -140,9 +140,11 @@ header {
     align-items: center;
 
 }
-.menu{
+
+.menu {
     display: none;
 }
+
 .search {
     display: flex;
     align-items: center;
@@ -166,6 +168,7 @@ header {
     margin-left: 1rem;
     width: 90%;
 }
+
 .left-header {
     display: flex;
     align-items: center;
@@ -179,12 +182,14 @@ header {
     margin-right: 1rem;
     border: 1px solid black;
 }
+
 main {
     flex: 1;
     background-color: var(--pageBackground);
     padding-inline: 1rem;
     padding-top: 1.01rem;
 }
+
 .grid-cont {
     margin-top: 1rem;
     display: grid;
@@ -195,6 +200,7 @@ main {
         "cont5 cont5 cont6 cont6"
         "cont7 cont7 cont7 cont7";
 }
+
 .cont {
     border: 2px solid black;
     border-radius: 9px;
@@ -203,69 +209,86 @@ main {
     flex-direction: column;
     gap: 0.2rem;
 }
+
 .grid-icons {
     height: 2rem;
     width: 2rem;
 }
+
 .stat-value {
     font-size: 1.5rem;
     font-weight: bold;
 }
+
 .mid-text {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
+
 .growth {
     display: inline;
     margin: 0;
     color: var(--growthpercent);
 }
+
 .growth::before {
     content: "↑ ";
 }
+
 .mid-text span {
     color: var(--growthpercent);
 }
+
 .cont1 {
     background-color: var(--userBg);
     grid-area: cont1;
 }
+
 .cont2 {
     background-color: var(--revenueBg);
     grid-area: cont2;
 }
+
 .cont3 {
     background-color: var(--orderBg);
     grid-area: cont3;
 }
+
 .cont4 {
     background-color: var(--ratingBg);
     grid-area: cont4;
 }
+
 .cont5 {
     background-color: white;
     grid-area: cont5;
 }
+
 .cont5-top {
     display: flex;
     justify-content: space-between;
 }
+
 .down-arrow {
     border: 1px solid black;
     border-radius: 10px;
     padding-inline: 0.4rem;
 }
+
 .down-arrow::after {
     content: " ▾";
 }
+
 .graph-img {
     height: 100%;
     width: 100%;
 }
+
 .cont6 {
     grid-area: cont6;
 }
+
 .cont6-top {
     display: flex;
     justify-content: space-between;
@@ -274,19 +297,23 @@ main {
 .top-products {
     margin-top: 1.5rem;
 }
+
 .view-all {
     color: var(--primary, #645AF8);
     text-decoration: none;
     font-weight: bold;
 }
+
 .view-all::after {
     content: " →";
 }
+
 .product {
     display: flex;
     gap: 1.5rem;
     padding-block: 0.2rem;
 }
+
 .product span {
     font-weight: bold;
 }
@@ -294,35 +321,42 @@ main {
 .name-price {
     margin-right: auto;
 }
+
 .product-img {
     height: 4rem;
     width: 4rem;
     border-radius: 10px;
 }
+
 .cont7-top {
     display: flex;
     margin-bottom: 0.5rem;
 }
+
 .cont7 {
     grid-area: cont7;
 }
+
 .cont7-top p {
     margin-right: auto;
-    /* font-weight: bold; */
 }
-.container-headings{
+
+.container-headings {
     font-weight: bold;
     font-size: 1.3rem;
 }
+
 .activity {
     display: flex;
     align-items: center;
     gap: 1.4rem;
     margin-bottom: 1rem;
 }
+
 .activity-msg {
     margin-right: auto;
 }
+
 .recent-icons {
     height: 1.3rem;
     width: 1.3rem;
@@ -334,43 +368,49 @@ main {
     .grid-cont {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-template-areas:
-        "cont1 cont2"
-        "cont3 cont4"
-        "cont5 cont5"
-        "cont6 cont6"
-        "cont7 cont7"
+            "cont1 cont2"
+            "cont3 cont4"
+            "cont5 cont5"
+            "cont6 cont6"
+            "cont7 cont7"
         ;
 
     }
 }
-@media (max-width: 490px){
-    .grid-cont{
+
+@media (max-width: 490px) {
+    .grid-cont {
         grid-template-columns: 1fr;
-        grid-template-areas: 
-        "cont1"
-        "cont2"
-        "cont3"
-        "cont4"
-        "cont5"
-        "cont6"
-        "cont7";
+        grid-template-areas:
+            "cont1"
+            "cont2"
+            "cont3"
+            "cont4"
+            "cont5"
+            "cont6"
+            "cont7";
     }
-    .sidebar{
+
+    .sidebar {
         display: none;
     }
-    .menu{
+
+    .menu {
         display: block;
         margin-left: 1rem;
     }
-    h1{
+
+    h1 {
         font-size: 1.6rem;
     }
+
     .stat-value {
-    font-size: 1.1rem;
-    font-weight: bold;
-}
-.container-headings{
-    font-weight: bold;
-    font-size: 1rem;
-}
+        font-size: 1.1rem;
+        font-weight: bold;
+    }
+
+    .container-headings {
+        font-weight: bold;
+        font-size: 1rem;
+    }
 }
