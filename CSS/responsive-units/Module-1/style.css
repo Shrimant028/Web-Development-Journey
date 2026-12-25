@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(172, 213, 229);
+
+}
+
+.card {
+    margin: auto;
+    padding: 1em 1em;
+    background-color: white;
+    min-width: 200px;
+    max-width: 20%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.price span {
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.features {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.pad-bottom {
+    padding-bottom: 1em;
+
+}
+
+img {
+    height: 0.8rem;
+    width: 0.8rem;
+}
+
+.btn-started {
+    background-color: rgb(31, 81, 210);
+    color: white;
+    font-weight: bold;
+    border: none;
+    height: 3em;
+    width: 75%;
+    margin-inline: auto;
+    border-radius: 14px;
+}
