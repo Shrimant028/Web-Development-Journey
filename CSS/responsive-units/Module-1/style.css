@@ -50,7 +50,7 @@ img {
     color: white;
     font-weight: bold;
     border: none;
-    height: 3em;
+    padding: 1em;
     width: 75%;
     margin-inline: auto;
     border-radius: 14px;
