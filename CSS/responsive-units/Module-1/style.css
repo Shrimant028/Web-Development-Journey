@@ -6,6 +6,8 @@
 
 body {
     background-color: rgb(172, 213, 229);
+    display: flex;
+    min-height: 100dvh;
 
 }
 
@@ -13,8 +15,8 @@ body {
     margin: auto;
     padding: 1em 1em;
     background-color: white;
-    min-width: 200px;
-    max-width: 20%;
+    width: 90%;
+    max-width: 24rem;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
