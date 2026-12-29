@@ -22,34 +22,13 @@ body {
     animation-duration: 1000ms;
     animation-timing-function: linear;
     animation-iteration-count: infinite;
-    transition: transform 100ms linear 1s;
 }
 
 @keyframes loading-spinner {
-    0% {
+    from {
         transform: rotate(0deg);
     }
-
-    20% {
-        transform: rotate(50deg);
-
-    }
-
-    40% {
-        transform: rotate(100deg);
-
-    }
-
-    60% {
-        transform: rotate(150deg);
-
-    }
-
-    80% {
-        transform: rotate(200deg);
-
-    }
-    100%{
+    to {
         transform: rotate(360deg);
     }
 }
