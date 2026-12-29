@@ -19,7 +19,7 @@ body{
     border-radius: 50%;
     background-color: #1b3ad1;
 
-    animation: Bouncing-ball 900ms linear 100ms infinite alternate-reverse;
+    animation: Bouncing-ball 900ms ease-in infinite alternate-reverse;
 }
 
 @keyframes Bouncing-ball{
