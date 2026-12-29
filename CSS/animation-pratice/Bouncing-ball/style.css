@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    padding: 80px;
+    border-bottom: 5px solid lightgray;
+}
+.ball{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: #1b3ad1;
+
+    animation: Bouncing-ball 900ms linear 100ms infinite alternate-reverse;
+}
+
+@keyframes Bouncing-ball{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(80px);
+    }
+}
