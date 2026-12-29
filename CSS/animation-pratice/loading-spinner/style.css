@@ -17,32 +17,39 @@ body {
     border: 5px solid lightgray;
     border-top-color: rgb(2, 46, 148);
     border-radius: 50%;
-    transition: color 800ms ease-in 1s;
-
+    
     animation-name: loading-spinner;
     animation-duration: 1000ms;
     animation-timing-function: ease-in;
     animation-iteration-count: infinite;
+    transition: transform 100ms ease-in 1s;
 }
 
 @keyframes loading-spinner {
     0% {
-        border-top-color: rgb(2, 46, 148);
+        transform: rotate(0deg);
     }
 
-    25% {
-        border-right-color: rgb(2, 46, 148);
+    20% {
+        transform: rotate(50deg);
+
     }
 
-    50% {
-        border-bottom-color: rgb(2, 46, 148);
+    40% {
+        transform: rotate(100deg);
+
     }
 
-    75% {
-        border-left-color: rgb(2, 46, 148);
+    60% {
+        transform: rotate(150deg);
+
     }
 
-    100% {
-        border-top-color: rgb(2, 46, 148);
+    80% {
+        transform: rotate(200deg);
+
+    }
+    100%{
+        transform: rotate(360deg);
     }
 }
