@@ -48,7 +48,22 @@ header {
   font-weight: bold;
 }
 
-a:hover {
-  text-decoration: underline #544bf1;
-  color: #544bf1;
+a:hover::after {
+  content: " ";
+  background-color: #544bf1;
+  display: block;
+  height: 2px;
+  /* width: 100%; */
+  animation: underline-animation 600ms ease-in 1 forwards alternate;
+  
+}
+
+
+@keyframes underline-animation{
+  0%{
+    width: 0%;
+  }
+  100%{
+    width: 100%;
+  }
 }
