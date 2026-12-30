@@ -1,41 +1,51 @@
-/* Write your CSS transitions, transforms and animations here. */
-
-*{
+:root{
+    --page-bg-color: #101116;
+    --card-bg: #1B1C24;
+    --primary-color: white;
+    --badge-bg: #BEF264;
+    --border-radius: 10px;
+}
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #101116;
+    background-color: var(--page-bg-color);
     color: white;
 }
-.product-container{
-    background-color: #1B1C24;
+
+.product-container {
+    background-color: var(--card-bg);
     padding: 0.8rem;
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    border-radius: 10px;
+    border-radius: var(--border-radius);
     transition: transform 100ms ease-out;
     position: relative;
 
 }
-.product-container:hover{
+
+.product-container:hover {
     transition: transform 1000ms ease-in 10ms;
     border: 2px solid #A78BFA;
     transform: translateY(-6px);
 }
-.product-img{
+
+.product-img {
     background-color: #333043;
-    border-radius: 10px;
+    border-radius: var(--border-radius);
     min-width: 80%;
     margin-inline: 0.6rem;
 }
-.product-img img{
+
+.product-img img {
     height: 100px;
     width: 100px;
     margin-inline: auto;
@@ -43,53 +53,60 @@ body{
     padding: 1rem;
     transition: transform 300ms ease-in;
 }
+
 .product-container:hover img {
     transform: scale(1.2) rotate(-20deg);
 }
-.badge{
+
+.badge {
     font-size: 0.7rem;
-    border-radius: 8px;
+    border-radius: var(--border-radius);
     padding: 0.4em;
-    background-color: #BEF264;
+    background-color: var(--badge-bg);
     color: black;
     position: absolute;
     top: 10px;
     right: 10px;
-    
-}
-.product-container:hover .badge{
-    animation: New-btn-animation 1500ms ease-in 1ms infinite alternate;
 
 }
-@keyframes New-btn-animation{
-    0%{
+
+.product-container:hover .badge {
+    animation: New-btn-animation 1500ms ease-in 1ms infinite alternate;
+}
+
+@keyframes New-btn-animation {
+    0% {
         transform: scale(1);
     }
-    100%{
+
+    100% {
         transform: scale(1.1);
     }
 }
 
-.badge:hover{
+.badge:hover {
     transform: scale(1.1);
 }
-.product-name{
+
+.product-name {
     font-size: 1.1rem;
     font-weight: bold;
 }
-.product-description{
+
+.product-description {
     font-size: 0.8em;
     color: #6D6D76;
 }
-.price{
+
+.price {
     font-weight: bold;
     font-size: 1.1rem;
 }
-.btn-card{
+
+.btn-card {
     padding: 0.8em;
     background-color: #A78BFA;
     border: none;
     font-weight: bold;
     border-radius: 9px;
 }
-
