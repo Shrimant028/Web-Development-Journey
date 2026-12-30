@@ -44,6 +44,9 @@ body {
     min-width: 80%;
     margin-inline: 0.6rem;
 }
+.product-container:hover .product-img{
+    box-shadow: 1px 1px 10px 2px rgba(92, 148, 172, 0.728);
+}
 
 .product-img img {
     height: 100px;
