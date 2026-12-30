@@ -43,7 +43,7 @@ body{
     padding: 1rem;
     transition: transform 300ms ease-in;
 }
-.product-img img:hover{
+.product-container:hover img {
     transform: scale(1.2) rotate(-20deg);
 }
 .badge{
@@ -55,11 +55,10 @@ body{
     position: absolute;
     top: 10px;
     right: 10px;
-    /* transition: transform 300ms ease-out 10ms; */
     
 }
-.badge:hover{
-    animation: New-btn-animation 1500ms ease-in 1ms infinite;
+.product-container:hover .badge{
+    animation: New-btn-animation 1500ms ease-in 1ms infinite alternate;
 
 }
 @keyframes New-btn-animation{
