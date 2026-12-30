@@ -87,6 +87,11 @@ body {
         transform: scale(1.1);
     }
 }
+@media (prefers-reduced-motion: reduce){
+    .product-container:hover .badge {
+        animation: none;
+    }
+}
 
 .badge:hover {
     transform: scale(1.1);
@@ -99,7 +104,6 @@ body {
 
 .product-description {
     font-size: 0.8em;
-    color: #6D6D76;
 }
 
 .price {
@@ -113,4 +117,8 @@ body {
     border: none;
     font-weight: bold;
     border-radius: 9px;
+}
+.btn-card:focus-visible{
+    outline: 3px solid greenyellow;
+    outline-offset: 4px;
 }
