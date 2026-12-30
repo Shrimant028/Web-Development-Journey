@@ -47,23 +47,14 @@ header {
   color: white;
   font-weight: bold;
 }
-
-a:hover::after {
+.navRight a::after{
   content: " ";
   background-color: #544bf1;
   display: block;
   height: 2px;
-  /* width: 100%; */
-  animation: underline-animation 600ms ease-in 1 forwards alternate;
-  
+  width: 0%;
+  transition: width 600ms ease;
 }
-
-
-@keyframes underline-animation{
-  0%{
-    width: 0%;
-  }
-  100%{
-    width: 100%;
-  }
+.navRight a:hover::after{
+  width: 100%;
 }
