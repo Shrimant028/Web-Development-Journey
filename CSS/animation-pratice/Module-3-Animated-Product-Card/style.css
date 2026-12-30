@@ -43,6 +43,7 @@ body {
     border-radius: var(--border-radius);
     min-width: 80%;
     margin-inline: 0.6rem;
+    transition: box-shadow 400ms ease;
 }
 .product-container:hover .product-img{
     box-shadow: 1px 1px 10px 2px rgba(92, 148, 172, 0.728);
