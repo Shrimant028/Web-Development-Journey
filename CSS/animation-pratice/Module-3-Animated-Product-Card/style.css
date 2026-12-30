@@ -41,12 +41,12 @@ body{
     margin-inline: auto;
     display: flex;
     padding: 1rem;
+    transition: transform 300ms ease-in;
 }
 .product-img img:hover{
     transform: scale(1.2) rotate(-20deg);
 }
 .badge{
-    /* display: none; */
     font-size: 0.7rem;
     border-radius: 8px;
     padding: 0.4em;
