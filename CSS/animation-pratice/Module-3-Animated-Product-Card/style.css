@@ -1,0 +1,74 @@
+/* Write your CSS transitions, transforms and animations here. */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #101116;
+    color: white;
+}
+.product-container{
+    background-color: #1B1C24;
+    padding: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-radius: 10px;
+}
+.product-container:hover{
+    transition: transform 1000ms ease-in 10ms;
+    border: 2px solid #A78BFA;
+    transform: translateY(-5px);
+}
+.product-img{
+    background-color: #333043;
+    border-radius: 10px;
+    min-width: 80%;
+    margin-inline: 0.6rem;
+}
+.product-img img{
+    height: 100px;
+    width: 100px;
+    margin-inline: auto;
+    display: flex;
+    padding: 1rem;
+
+}
+.product-img img:hover{
+    transform: scale(1.2) rotate(-20deg);
+}
+.badge{
+    display: none;
+    border-radius: 10px;
+    padding: 0.5em;
+    background-color: #BEF264;
+    color: black;
+    position: sticky;
+    top: 1px;
+}
+.product-name{
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+.product-description{
+    font-size: 0.8em;
+    color: #6D6D76;
+}
+.price{
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.btn-card{
+    padding: 0.8em;
+    background-color: #A78BFA;
+    border: none;
+    font-weight: bold;
+    border-radius: 9px;
+}
+
